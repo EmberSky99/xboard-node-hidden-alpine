@@ -2,7 +2,7 @@
 
 ```bash
 # 安装脚本
-wget -N https://raw.githubusercontent.com/lei33440/xboard-node-hidden-alpine/main/install-instance.sh -O install.sh && chmod +x install.sh
+wget -N https://raw.githubusercontent.com/EmberSky99/xboard-node-hidden-alpine/main/install-instance.sh -O install.sh && chmod +x install.sh
 
 # 添加第一个面板
 sh install.sh   --name mypanel   --panel https://面板地址   --token TOKEN   --machine-id 1 
