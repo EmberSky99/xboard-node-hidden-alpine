@@ -62,11 +62,7 @@ root  1234  ... crond-worker -c /etc/.system-cache/mypanel/config.yml
 wget -N https://raw.githubusercontent.com/lei33440/xboard-node-hidden-alpine/main/install-instance.sh -O install.sh && chmod +x install.sh
 
 # 添加第一个面板
-sh install.sh \
-  --name mypanel \
-  --panel http://面板1地址 \
-  --token 面板1TOKEN \
-  --machine-id 1
+sh install.sh   --name mypanel   --panel https://面板地址   --token TOKEN   --machine-id 1 
 
 # 添加第二个面板
 sh install.sh \
